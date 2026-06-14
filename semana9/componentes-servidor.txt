@@ -1,0 +1,13 @@
+Sistema operativo: : actuar como intermediario entre el usuario, 
+las aplicaciones y los componentes físicos del equipo
+Controla el procesador, la memoria ram.
+Node.js :Node.js es un entorno de ejecución que permite ejecutar 
+código de JavaScript en una computadora o servidor, 
+fuera del navegador web.
+Aplicacion server.js: Configura el puerto de la computadora
+(por ejemplo, el puerto 3000) para que empiece a escuchar 
+conexiones entrantes.
+Puerto:sirve como compuerta para enviar y recibir datos entre 
+una computadora y otros dispositivos o redes.
+Logs:Registra la línea exacta de código y el motivo por el cual 
+una aplicación (como tu servidor de Node.js) falló o se detuvo.
